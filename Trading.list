@@ -1,8 +1,8 @@
 # NAME: Trading
-# UPDATED: 2026-11-07
-# DOMAIN-SUFFIX: 108
-# DOMAIN: 21
-# TOTAL: 129
+# UPDATED: 2026-12-17
+# DOMAIN-SUFFIX: 134
+# DOMAIN: 19
+# TOTAL: 153
 
 DOMAIN-SUFFIX,binance.com
 DOMAIN-SUFFIX,binance.me
@@ -119,9 +119,6 @@ DOMAIN,openapi.tigerfintech.com
 DOMAIN-SUFFIX,longbridge.com
 DOMAIN-SUFFIX,longbridge.hk
 DOMAIN-SUFFIX,longbridge.sg
-DOMAIN,openapi.longbridge.cn
-DOMAIN,openapi-quote.longbridge.cn
-DOMAIN,openapi-trade.longbridge.cn
 DOMAIN-SUFFIX,mexc.co
 DOMAIN-SUFFIX,mexc.in
 DOMAIN,static.mocortech.com
@@ -132,4 +129,35 @@ DOMAIN-SUFFIX,interactivebrokers.co.in
 DOMAIN-SUFFIX,interactivebrokers.co.jp
 DOMAIN-SUFFIX,interactivebrokers.com.au
 DOMAIN-SUFFIX,tigerbrokers.com.au
-DOMAIN,open.longbridge.cn
+
+# Bybit WebSocket
+DOMAIN,stream.manepa.jp
+DOMAIN,stream.spark-fintech.com
+
+# Longbridge, Futu and Tiger Brokers
+DOMAIN-SUFFIX,longbridge.cloud
+DOMAIN-SUFFIX,longbridge.cn
+DOMAIN-SUFFIX,longbridge.global
+DOMAIN-SUFFIX,longbridgeapp.com
+DOMAIN-SUFFIX,longbridgehk.com
+DOMAIN-SUFFIX,longportapp.com
+DOMAIN-SUFFIX,lbctrl.com
+DOMAIN-SUFFIX,lbkrs.com
+DOMAIN-SUFFIX,wbrks.com
+DOMAIN-SUFFIX,futu.cn
+DOMAIN-SUFFIX,futu.link
+DOMAIN-SUFFIX,futu5.com
+DOMAIN-SUFFIX,futuau.com
+DOMAIN-SUFFIX,futuhkapp.com
+DOMAIN-SUFFIX,futuniuniu.com
+DOMAIN-SUFFIX,futusg.com
+DOMAIN-SUFFIX,futustatic.com
+DOMAIN-SUFFIX,fututrade.com
+DOMAIN-SUFFIX,laohu8.com
+DOMAIN-SUFFIX,skytigris.cn
+DOMAIN-SUFFIX,tigerbbs.cn
+DOMAIN-SUFFIX,tigerbbs.com
+DOMAIN-SUFFIX,xiaohu8.com
+DOMAIN-SUFFIX,futu.com
+DOMAIN-SUFFIX,futubull.cn
+DOMAIN-SUFFIX,longportapp.cn
