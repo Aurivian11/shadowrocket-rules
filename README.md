@@ -4,6 +4,11 @@
 
 **[🚀 一键导入小火箭 · 分开版](https://lowertop.github.io/Shadowrocket-First/redirect.html?url=shadowrocket://config/add/https://raw.githubusercontent.com/Aurivian11/shadowrocket-rules/main/%E5%88%86%E5%BC%80%E7%89%88.conf)**　·　[查看配置](./%E5%88%86%E5%BC%80%E7%89%88.conf)　·　[配置直链](https://raw.githubusercontent.com/Aurivian11/shadowrocket-rules/main/%E5%88%86%E5%BC%80%E7%89%88.conf)　·　[切换到合并版](https://github.com/Aurivian11/shadowrocket-rules-merged)
 
+<p align="center">
+  <a href="./assets/import.png"><img src="./assets/import.png" width="244" height="244" alt="Shadowrocket 分开版导入二维码"></a><br>
+  <strong>扫码导入分开版</strong> · <a href="./assets/import.png">查看大图</a>
+</p>
+
 ## 如何导入
 
 1. 先在 Shadowrocket 添加自己的节点或订阅。这份配置不提供节点。
@@ -17,9 +22,7 @@ https://raw.githubusercontent.com/Aurivian11/shadowrocket-rules/main/%E5%88%86%E
 ```
 
 <details>
-<summary>在电脑上阅读？展开后用手机扫码导入分开版</summary>
-
-<p><img src="./assets/import.png" width="228" height="228" alt="Shadowrocket 分开版导入二维码"></p>
+<summary>查看导入地址与跳转说明</summary>
 
 按钮通过 [LOWERTOP 跳转页](https://github.com/LOWERTOP/Shadowrocket-First/blob/main/redirect.html) 打开小火箭。二维码直接使用下方的导入地址，不经过跳转页。
 
