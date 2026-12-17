@@ -2,18 +2,18 @@
 
 在 `AI` 和 `谷歌` 中分别选节点。Gemini 跟随海外 AI，YouTube 跟随 Google。国内 AI 继续直连。
 
-**[🚀 一键导入小火箭 · 分开版](https://lowertop.github.io/Shadowrocket-First/redirect.html?url=shadowrocket://config/add/https://raw.githubusercontent.com/Aurivian11/shadowrocket-rules/main/Shadowrocket-Split.conf)**　·　[查看配置](./Shadowrocket-Split.conf)　·　[配置直链](https://raw.githubusercontent.com/Aurivian11/shadowrocket-rules/main/Shadowrocket-Split.conf)　·　[切换到合并版](https://github.com/Aurivian11/shadowrocket-rules-merged)
+**[🚀 一键导入小火箭 · 分开版](https://lowertop.github.io/Shadowrocket-First/redirect.html?url=shadowrocket://config/add/https://raw.githubusercontent.com/Aurivian11/shadowrocket-rules/main/%E5%88%86%E5%BC%80%E7%89%88.conf)**　·　[查看配置](./%E5%88%86%E5%BC%80%E7%89%88.conf)　·　[配置直链](https://raw.githubusercontent.com/Aurivian11/shadowrocket-rules/main/%E5%88%86%E5%BC%80%E7%89%88.conf)　·　[切换到合并版](https://github.com/Aurivian11/shadowrocket-rules-merged)
 
 ## 如何导入
 
 1. 先在 Shadowrocket 添加自己的节点或订阅。这份配置不提供节点。
-2. 在 iPhone 或 iPad 的 Safari 中点击上方「一键导入」，通过 LOWERTOP 跳转页打开 Shadowrocket。回到「配置」页，确认已选用 `Shadowrocket-Split.conf`，将首页「全局路由」设为「配置」。
+2. 在 iPhone 或 iPad 的 Safari 中点击上方「一键导入」，通过 LOWERTOP 跳转页打开 Shadowrocket。回到「配置」页，确认已选用 `分开版.conf`，将首页「全局路由」设为「配置」。
 3. 打开代理分组，分别为 `AI`、`谷歌` 选节点。两组初始都选 `PROXY`，跟随首页节点。需要不同出口时，请手动选择不同节点。
 
 如果浏览器没有唤起小火箭，在「配置」页点右上角「＋」，粘贴下面的地址下载。已导入旧版时，请重新下载主配置并更新远程规则集。两版各引用 33 份规则集和 3 份域名集。
 
 ```text
-https://raw.githubusercontent.com/Aurivian11/shadowrocket-rules/main/Shadowrocket-Split.conf
+https://raw.githubusercontent.com/Aurivian11/shadowrocket-rules/main/%E5%88%86%E5%BC%80%E7%89%88.conf
 ```
 
 <details>
@@ -24,7 +24,7 @@ https://raw.githubusercontent.com/Aurivian11/shadowrocket-rules/main/Shadowrocke
 按钮通过 [LOWERTOP 跳转页](https://github.com/LOWERTOP/Shadowrocket-First/blob/main/redirect.html) 打开小火箭。二维码直接使用下方的导入地址，不经过跳转页。
 
 ```text
-shadowrocket://config/add/https://raw.githubusercontent.com/Aurivian11/shadowrocket-rules/main/Shadowrocket-Split.conf
+shadowrocket://config/add/https://raw.githubusercontent.com/Aurivian11/shadowrocket-rules/main/%E5%88%86%E5%BC%80%E7%89%88.conf
 ```
 
 </details>
