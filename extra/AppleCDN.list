@@ -1,0 +1,16 @@
+# Apple 专用 CDN
+# 共 13 条。策略由主配置中的 RULE-SET 指定。
+
+DOMAIN-SUFFIX,apple.com.akadns.net
+DOMAIN-SUFFIX,apple-support.akadns.net
+DOMAIN-SUFFIX,cdn-apple.com.akadns.net
+DOMAIN-SUFFIX,courier-push-apple.com.akadns.net
+DOMAIN-SUFFIX,itunes-apple.com.akadns.net
+DOMAIN-SUFFIX,ls-apple.com.akadns.net
+DOMAIN-SUFFIX,origin-apple.com.akadns.net
+DOMAIN-SUFFIX,push-apple.com.akadns.net
+DOMAIN-SUFFIX,icloud.com.akadns.net
+DOMAIN-SUFFIX,icloud.com.edgekey.net
+DOMAIN-SUFFIX,apple.com.edgekey.net.globalredir.akadns.net
+DOMAIN-SUFFIX,apple.com.edgesuite.net
+DOMAIN,e16991.b.akamaiedge.net

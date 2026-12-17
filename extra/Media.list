@@ -1,0 +1,8 @@
+# 流媒体补充域名和 Telegram 补充地址
+# 共 5 条。策略由主配置中的 RULE-SET 指定。
+
+DOMAIN-SUFFIX,litix.io
+DOMAIN-SUFFIX,discomax.com
+DOMAIN-SUFFIX,brightline.tv
+IP-CIDR,91.105.192.0/23,no-resolve
+IP-CIDR,185.76.151.0/24,no-resolve

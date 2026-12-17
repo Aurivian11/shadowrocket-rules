@@ -1,0 +1,14 @@
+# 银行直连
+# 共 11 条。策略由主配置中的 RULE-SET 指定。
+
+DOMAIN-SUFFIX,icbc.com.cn
+DOMAIN-SUFFIX,95588.com
+DOMAIN-SUFFIX,abchina.com
+DOMAIN-SUFFIX,abchina.com.cn
+DOMAIN-SUFFIX,95599.cn
+DOMAIN-SUFFIX,boc.cn
+DOMAIN-SUFFIX,bankofchina.com
+DOMAIN-SUFFIX,bank-of-china.com
+DOMAIN-SUFFIX,ccb.com
+DOMAIN-SUFFIX,ccb.cn
+DOMAIN-SUFFIX,ccb.com.cn

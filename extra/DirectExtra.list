@@ -1,0 +1,6 @@
+# 其他直连域名
+# 共 3 条。策略由主配置中的 RULE-SET 指定。
+
+DOMAIN-SUFFIX,jinrieluosi.cn
+DOMAIN-SUFFIX,zhijianfengyi.cn
+DOMAIN-SUFFIX,schwab.com.cn

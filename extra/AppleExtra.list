@@ -1,0 +1,6 @@
+# Apple 补充域名
+# 共 3 条。策略由主配置中的 RULE-SET 指定。
+
+DOMAIN-SUFFIX,apple
+DOMAIN-SUFFIX,apple-studies.com
+DOMAIN-SUFFIX,axm-usercontent-apple.com

@@ -1,0 +1,8 @@
+# 哔哩哔哩、漫画及音视频补充域名
+# 共 5 条。策略由主配置中的 RULE-SET 指定。
+
+DOMAIN-SUFFIX,bilicomic.com
+DOMAIN-SUFFIX,missevan.com
+DOMAIN-SUFFIX,maoer.com
+DOMAIN-SUFFIX,huasheng.cn
+DOMAIN-SUFFIX,updream.cn

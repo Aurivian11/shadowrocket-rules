@@ -1,0 +1,5 @@
+# 富途资讯和 WordPress 文档的优先规则
+# 共 2 条。策略由主配置中的 RULE-SET 指定。
+
+DOMAIN-SUFFIX,news.futunn.com
+DOMAIN,codex.wordpress.org

@@ -1,0 +1,6 @@
+# TikTok 专用 CDN
+# 共 3 条。策略由主配置中的 RULE-SET 指定。
+
+DOMAIN-SUFFIX,tiktokcdn-us.com.edgesuite.net
+DOMAIN-SUFFIX,tiktokcdn.com.edgesuite.net
+DOMAIN-SUFFIX,tiktokv.com.edgesuite.net
